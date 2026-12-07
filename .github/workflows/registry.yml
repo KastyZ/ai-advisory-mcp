@@ -1,0 +1,23 @@
+name: Publish to MCP Registry
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch or tag with server.json
+        required: true
+        default: v1.1
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+      - name: Install mcp-publisher
+        run: |
+          curl -L "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher publish
