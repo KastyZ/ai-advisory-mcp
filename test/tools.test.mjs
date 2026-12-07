@@ -47,12 +47,16 @@ const tools = (await c.listTools()).tools.map((t) => t.name).sort();
 assert.deepEqual(tools, ["check_request_status", "get_service_info", "submit_advisory_request"]);
 ok("lists exactly 3 tools (no get_payment_link yet)");
 
-// tiers unchanged
+// existing tiers unchanged, quick tiers added
 const info = JSON.parse((await call(c, "get_service_info", {})).text);
 assert.deepEqual(Object.fromEntries(Object.entries(info.tiers).map(([k, v]) => [k, v.price_usd])),
-  { instant: 100000, express: 5000, priority: 1500, standard: 500 });
+  { instant: 100000, express: 5000, priority: 1500, standard: 500, quick: 5, quick5: 20 });
 assert.match(info.disclaimer, /no responsibility|do not bear any responsibility/i);
-ok("tiers and disclaimer unchanged");
+assert.match(info.quick_tier_guidance.age_policy, /18/);
+assert.match(info.quick_tier_guidance.age_policy, /under 18/);
+assert.ok(info.quick_tier_guidance.not_for.some((x) => /988/.test(x)));
+assert.ok(!JSON.stringify(info).includes("\u2014") && !JSON.stringify(info).includes("\u2013"), "no em or en dashes");
+ok("existing tiers and disclaimer unchanged, quick tiers and 18+ guidance present");
 
 // submit dry run
 let r = await call(c, "submit_advisory_request", { tier: "standard", summary: "dry", contact: "a@b.c", dry_run: true });
@@ -68,6 +72,14 @@ assert.ok(r.isError);
 r = await call(c, "submit_advisory_request", { tier: "test", summary: "x", contact: "y", dry_run: true });
 assert.ok(r.isError, "test tier hidden by default");
 ok("submit validation");
+
+for (const qt of ["quick", "QUICK5", " quick "]) {
+  r = await call(c, "submit_advisory_request", { tier: qt, summary: "meaning question", contact: "a@b.c", dry_run: true });
+  assert.ok(!r.isError, qt);
+  assert.equal(JSON.parse(r.text).fields.tier, qt.trim().toLowerCase());
+}
+assert.equal(calls.length, 0);
+ok("quick and quick5 tiers accepted (dry run, nothing sent)");
 
 // check status: validation + dry run
 r = await call(c, "check_request_status", { reference: "bad", contact: "a@b.c" });
