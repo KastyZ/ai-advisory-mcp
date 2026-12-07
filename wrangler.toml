@@ -1,0 +1,4 @@
+# Cloudflare Workers config for the hosted (Streamable HTTP) version. See docs/hosting.md.
+name = "ai-advisory-committee-mcp"
+main = "src/worker.ts"
+compatibility_date = "2026-12-01"
