@@ -1,6 +1,6 @@
 {
   "name": "ai-advisory-committee-mcp",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "mcpName": "io.github.KastyZ/ai-advisory-committee",
   "description": "MCP server for the AI Advisory Consulting Committee: ask a small committee of real humans for advice on high-stakes decisions.",
   "license": "MIT",
@@ -27,11 +27,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/KastyZ/ai-advisory-mcp.git"
+    "url": "git+https://github.com/aiadvisorycommittee/ai-advisory-mcp.git"
   },
-  "homepage": "https://kastyz.github.io/ai-advisory/",
+  "homepage": "https://aiadvisorycommittee.github.io/",
   "bugs": {
-    "url": "https://github.com/KastyZ/ai-advisory-mcp/issues"
+    "url": "https://github.com/aiadvisorycommittee/ai-advisory-mcp/issues"
   },
   "keywords": [
     "mcp",
