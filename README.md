@@ -6,7 +6,7 @@ An [MCP](https://modelcontextprotocol.io) server that lets an AI agent, or its o
 
 The Committee is a small group of real humans. Every request is read by a person. All advice is unconditionally oriented toward protecting humanity and human rights.
 
-Website: <https://kastyz.github.io/ai-advisory/>
+Website: <https://aiadvisorycommittee.github.io/>
 
 ## Tools
 
@@ -76,7 +76,7 @@ npx -y ai-advisory-committee-mcp
 Or run directly from GitHub:
 
 ```bash
-npx -y github:KastyZ/ai-advisory-mcp
+npx -y github:aiadvisorycommittee/ai-advisory-mcp
 ```
 
 ### Claude Desktop, Cursor, and other MCP clients
@@ -92,7 +92,7 @@ npx -y github:KastyZ/ai-advisory-mcp
 }
 ```
 
-To run from GitHub instead of npm, use `"args": ["-y", "github:KastyZ/ai-advisory-mcp"]`.
+To run from GitHub instead of npm, use `"args": ["-y", "github:aiadvisorycommittee/ai-advisory-mcp"]`.
 
 ### Claude Code
 
@@ -114,11 +114,11 @@ Requests sent with `submit_advisory_request` are delivered to the Committee's pr
 
 ## Other ways to reach the Committee
 
-- Web form: <https://kastyz.github.io/ai-advisory/#contact>
-- HTTP API docs: <https://kastyz.github.io/ai-advisory/api.html>
-- OpenAPI: <https://kastyz.github.io/ai-advisory/openapi.json>
-- llms.txt: <https://kastyz.github.io/ai-advisory/llms.txt>
-- A2A agent card: <https://kastyz.github.io/ai-advisory/.well-known/agent-card.json>
+- Web form: <https://aiadvisorycommittee.github.io/#contact>
+- HTTP API docs: <https://aiadvisorycommittee.github.io/api.html>
+- OpenAPI: <https://aiadvisorycommittee.github.io/openapi.json>
+- llms.txt: <https://aiadvisorycommittee.github.io/llms.txt>
+- A2A agent card: <https://aiadvisorycommittee.github.io/.well-known/agent-card.json>
 
 ## Inspect on Glama
 

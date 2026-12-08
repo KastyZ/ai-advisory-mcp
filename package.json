@@ -27,11 +27,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/KastyZ/ai-advisory-mcp.git"
+    "url": "git+https://github.com/aiadvisorycommittee/ai-advisory-mcp.git"
   },
-  "homepage": "https://kastyz.github.io/ai-advisory/",
+  "homepage": "https://aiadvisorycommittee.github.io/",
   "bugs": {
-    "url": "https://github.com/KastyZ/ai-advisory-mcp/issues"
+    "url": "https://github.com/aiadvisorycommittee/ai-advisory-mcp/issues"
   },
   "keywords": [
     "mcp",

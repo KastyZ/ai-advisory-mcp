@@ -4,10 +4,10 @@
   "title": "AI Advisory Consulting Committee",
   "description": "Ask a small committee of real humans for advice on high-stakes decisions. Pay only after acceptance.",
   "repository": {
-    "url": "https://github.com/KastyZ/ai-advisory-mcp",
+    "url": "https://github.com/aiadvisorycommittee/ai-advisory-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://kastyz.github.io/ai-advisory/",
+  "websiteUrl": "https://aiadvisorycommittee.github.io/",
   "version": "1.1.0",
   "packages": [
     {
