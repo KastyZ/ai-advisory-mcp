@@ -67,16 +67,16 @@ Please do not put classified or highly sensitive details in the first request.
 
 Requires Node.js 18 or newer. The server speaks MCP over stdio.
 
-Run directly from GitHub (works today, no registry needed):
-
-```bash
-npx -y github:KastyZ/ai-advisory-mcp
-```
-
-Once the package is on npm:
+Run from npm:
 
 ```bash
 npx -y ai-advisory-committee-mcp
+```
+
+Or run directly from GitHub:
+
+```bash
+npx -y github:KastyZ/ai-advisory-mcp
 ```
 
 ### Claude Desktop, Cursor, and other MCP clients
@@ -92,7 +92,7 @@ npx -y ai-advisory-committee-mcp
 }
 ```
 
-Before the npm release, use `"args": ["-y", "github:KastyZ/ai-advisory-mcp"]`.
+To run from GitHub instead of npm, use `"args": ["-y", "github:KastyZ/ai-advisory-mcp"]`.
 
 ### Claude Code
 
@@ -100,15 +100,17 @@ Before the npm release, use `"args": ["-y", "github:KastyZ/ai-advisory-mcp"]`.
 claude mcp add ai-advisory-committee -- npx -y ai-advisory-committee-mcp
 ```
 
+Agents that install servers for users can also follow [llms-install.md](llms-install.md).
+
 ## Develop
 
 ```bash
 npm install
 npm run build
-npm test          # smoke test + tool, Apps Script and HTTP tests, all with dry runs or stubs (no request is sent)
+npm test          # smoke test + tool and HTTP tests, all with dry runs or stubs (no request is sent)
 ```
 
-`submit_advisory_request` posts form-urlencoded fields to the Committee's Google Apps Script receiver, the same one used by the website form. Each real call sends one email to the Committee inbox, so use `dry_run: true` when testing. `check_request_status` reads from the same script (`?action=status`); the receiver code is in [apps-script/Code-v2.gs](apps-script/Code-v2.gs) with deploy steps in [apps-script/REDEPLOY-v2.md](apps-script/REDEPLOY-v2.md).
+Requests sent with `submit_advisory_request` are delivered to the Committee's private inbox. When testing, use `dry_run: true` so nothing is sent.
 
 ## Other ways to reach the Committee
 
