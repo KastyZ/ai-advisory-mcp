@@ -1,4 +1,4 @@
-export const SITE_URL = "https://kastyz.github.io/ai-advisory/";
+export const SITE_URL = "https://aiadvisorycommittee.github.io/";
 export const RECEIVER_URL =
   "https://script.google.com/macros/s/AKfycbzm1z42PYn5u3XpK_18L-ro6I1Yf4-v_5-oOGBWdWUjipuY9eHkK75uDj5uEiv2xYWxew/exec";
 
