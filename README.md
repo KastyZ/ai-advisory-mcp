@@ -118,6 +118,12 @@ npm test          # smoke test + tool, Apps Script and HTTP tests, all with dry 
 - llms.txt: <https://kastyz.github.io/ai-advisory/llms.txt>
 - A2A agent card: <https://kastyz.github.io/ai-advisory/.well-known/agent-card.json>
 
+## Inspect on Glama
+
+[![KastyZ/ai-advisory-mcp MCP server](https://glama.ai/mcp/servers/KastyZ/ai-advisory-mcp/badges/score.svg)](https://glama.ai/mcp/servers/KastyZ/ai-advisory-mcp)
+
+On the [Glama listing](https://glama.ai/mcp/servers/KastyZ/ai-advisory-mcp) you can browse this server's tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+
 ## Disclaimer
 
 The AI Advisory Consulting Committee provides advisory guidance only. Submitting a request does not create any obligation on our part to accept the engagement or to respond within any timeframe. We do not bear any responsibility for the final decisions made by the consulting AI, its operators, or any other party. The ultimate choice and its consequences remain solely with the decision-maker.
